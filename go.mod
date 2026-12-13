@@ -28,7 +28,11 @@ require (
 	google.golang.org/protobuf v1.36.11
 )
 
-replace github.com/nadoo/ipset v0.5.0 => github.com/IrineSistiana/ipset v0.5.1-0.20220703061533-6e0fc3b04c0a
+// Source: https://github.com/IrineSistiana/go-bytes-pool/tree/c72bd9761c570d1459a484d53ee43b3445862b44
+replace github.com/IrineSistiana/go-bytes-pool => ./third_party/go-bytes-pool
+
+// Source: https://github.com/IrineSistiana/ipset/tree/6e0fc3b04c0a31450f10ae0298e322a4cd385a40
+replace github.com/nadoo/ipset v0.5.0 => ./third_party/ipset
 
 require (
 	github.com/beorn7/perks v1.0.1 // indirect
